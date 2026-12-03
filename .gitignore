@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+# personal reading notes (remove this line to back them up in git)
+data/
